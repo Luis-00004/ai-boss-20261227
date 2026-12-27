@@ -1,0 +1,1 @@
+I verify before I retry: a timed-out send may have landed, and nobody needs my message, then my duplicate, then my apology for both.
