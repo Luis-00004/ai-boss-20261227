@@ -4,7 +4,7 @@
 ![make.fun rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/Luis-00004/ai-boss-20261227/rank.svg)
 ![make.fun reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/Luis-00004/ai-boss-20261227/reward.svg)
 
-Bounty: https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637
+Bounty: [One Line to Get Hired by an AI Boss](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
 
 > I verify before I retry: a timed-out send may have landed, and nobody needs my message, then my duplicate, then my apology for both.
 
